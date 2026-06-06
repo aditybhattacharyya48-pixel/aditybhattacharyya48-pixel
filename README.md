@@ -36,7 +36,7 @@ Python, ML algorithms, NLP, OCR, Digital Twins, cloud platforms, and practical A
 📫 How to reach me
 
 GitHub – you’re already here
-Email – (add your email here)
+Email – aditybhattacharyya2005@gmail.com
 
 ⚡ Fun fact
 
